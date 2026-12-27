@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "One satisfies the predicate and four is the first larger qualifying value.",
+      "clause": "power",
+      "conclusion": "A numerical value counts once even if it has multiple power representations.",
+      "definitions": "The defining predicate uses a positive natural base and an exponent of at least two.",
+      "dependencies": "The only operations here are ordinary natural powers and equality.",
+      "hypotheses": "One is explicitly allowed as a positive base, while zero and exponent one are excluded.",
+      "nonvacuity": "The example has distinct representations five cubed and two to the seventh.",
+      "quantifiers": "The base and exponent are witnessed separately for each endpoint.",
+      "scope_and_credit": "The definition is that of A001597 and the linked predecessor entry, used by Wiseman.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The initial pair one and four is permitted as a candidate gap.",
+      "clause": "next",
+      "conclusion": "The right endpoint is a candidate successor of the chosen lower endpoint.",
+      "definitions": "Each endpoint must satisfy the same perfect-power predicate.",
+      "dependencies": "Unboundedness is imposed on the lower endpoint elsewhere, with powers unbounded by squares.",
+      "hypotheses": "Strict ordering excludes using the same value twice under different representations.",
+      "nonvacuity": "The numerical endpoints 125 and 128 witness a strictly ordered pair.",
+      "quantifiers": "For each lower bound the formulation chooses two ordered natural endpoints.",
+      "scope_and_credit": "The two-endpoint convention is the one used in Wiseman's interval characterization.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The endpoints are excluded from their own interior and need not have unique representations.",
+      "clause": "consecutive",
+      "conclusion": "With both endpoints perfect powers, this excludes every possible intermediate power.",
+      "definitions": "Interior exclusion is tested against powers of all admissible bases and exponents.",
+      "dependencies": "The power predicate is the same one used to require both endpoint memberships.",
+      "hypotheses": "Only points strictly between the endpoints are considered under the two implications.",
+      "nonvacuity": "Between 125 and 128 neither 126 nor 127 is a perfect power.",
+      "quantifiers": "The exclusion ranges over every natural number strictly inside the endpoint pair.",
+      "scope_and_credit": "This realizes the next distinct perfect power in the fourth fixed source line.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Between one and four the values two and three are both interior.",
+      "clause": "interior",
+      "conclusion": "The only primes counted are those strictly between this pair of endpoints.",
+      "definitions": "The interval is open, with two strict inequalities on natural numbers.",
+      "dependencies": "Strict inequality implements the predecessor definition without boundary collisions.",
+      "hypotheses": "The endpoints themselves are composite or one and are outside the quantified interval.",
+      "nonvacuity": "The checked example has interior 126 and 127, with only 127 prime.",
+      "quantifiers": "The prime witness and every competitor use the same strictly bounded interior condition.",
+      "scope_and_credit": "Wiseman's line four and the worked example both specify this open interval.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The interval one to four fails the uniqueness condition because it contains two primes.",
+      "clause": "unique",
+      "conclusion": "Unique existence prevents both prime-free gaps and gaps containing two or more primes.",
+      "definitions": "The conjunction combines both strict interval bounds with Nat.Prime.",
+      "dependencies": "The exact primality predicate agrees with the classical notion by Nat.prime_def.",
+      "hypotheses": "The condition applies only after the two powers and the lack of intermediate powers are established.",
+      "nonvacuity": "The replay verified the witness 127 and rejected 126 in the first qualifying gap.",
+      "quantifiers": "For each chosen pair there must be exactly one natural number satisfying the conjunction.",
+      "scope_and_credit": "The unique-prime condition is the alternate formulation of Wiseman's singleton records.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A bound of zero is allowed, and equality with any bound does not satisfy the strict inequality.",
+      "clause": "infinite",
+      "conclusion": "Unboundedness is equivalent to infinitude for this subset of natural numbers.",
+      "definitions": "The bound refers specifically to the lower endpoint rather than to the prime or upper endpoint.",
+      "dependencies": "Every bounded subset of natural numbers is finite, and every finite subset has an upper bound.",
+      "hypotheses": "All fixed requirements on the pair and its prime must hold for the chosen endpoints.",
+      "nonvacuity": "Choosing 125 and 128 works for any bound below 125 but is insufficient at the bound 125.",
+      "quantifiers": "Every natural bound is universally quantified outside the existential choice of endpoints.",
+      "scope_and_credit": "The unbounded question is asked explicitly in line five of Wiseman's entry.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "8e52d49d3a9e364a4bad0709ef8193881b637b91cc95ba1b0038bd167c780af8",
+  "repository": "lean4human/L4H-20261227-080433-719E-WisemanUniquePrimeBetweenPerfectPowers",
+  "reviewer_operation": "site-review-uckA5TJ4zKdacZuXX5GDF3tudr4k1RzTRekDWMNE6Xg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The clauses account for the positive-base power predicate, the two consecutive distinct powers, strict interior, uniqueness of the prime and unboundedness of the lower endpoints. The predecessor interpretation and the finite boundary examples agree independently with the interval interpretation.",
+  "source_digest": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b",
+  "target_id": "proposition"
+}

@@ -1,0 +1,105 @@
+{
+  "clauses": [
+    {
+      "excerpt": "perfect-powers",
+      "id": "power",
+      "lean_fragment": "wisemanPower x",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "next perfect power",
+      "id": "next",
+      "lean_fragment": "x < y ∧ wisemanPower x ∧ wisemanPower y",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "next perfect power",
+      "id": "consecutive",
+      "lean_fragment": "∀ z : ℕ, x < z → z < y → ¬ wisemanPower z",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "interval",
+      "id": "interior",
+      "lean_fragment": "x < p ∧ p < y",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a unique prime",
+      "id": "unique",
+      "lean_fragment": "∃! p : ℕ, x < p ∧ p < y ∧ Nat.Prime p",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "Is this sequence infinite?",
+      "id": "infinite",
+      "lean_fragment": "∀ B : ℕ, ∃ x y : ℕ, B < x",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "open-question",
+  "producer_operation": "site-publication-84c36212fe90433979f87c2fb5922152d4ca02df",
+  "reading": {
+    "en": {
+      "contribution": "Determine whether arbitrarily large consecutive perfect powers can enclose a single prime when powers of all exponents are ordered together.",
+      "credit": "Gus Wiseman asked the infinitude question in OEIS A378355 in 2024. Alain Marot recorded the corresponding primes in A178700 in 2010. Robert G. Wilson v checked the first five and Carlos Rivera added two. Carlo Corti reported a finite search conditional on maximal prime gap data.",
+      "motivation": "The cube of five and the seventh power of two enclose just one prime. Can this happen arbitrarily far along the list of perfect powers?",
+      "statement": "Call a positive integer a perfect power if it is $a^k$ for some integers $a\\ge1$ and $k\\ge2$. Order the distinct values increasingly. Consider consecutive values $x<y$ for which the open interval $(x,y)$ contains exactly one prime.\n\nAre there infinitely many such lower endpoints $x$? Equivalently, for every nonnegative integer $B$, is there such a pair with $x>B$?",
+      "title": "Do infinitely many gaps between consecutive perfect powers contain exactly one prime?"
+    },
+    "zh": {
+      "contribution": "把所有指数的完全幂排在一起，判断能否在任意大的位置找到只夹着一个素数的相邻两项。",
+      "credit": "Gus Wiseman 于 2024 年在 OEIS A378355 中提出无穷性问题。Alain Marot 于 2010 年在 A178700 中记录了对应的素数。Robert G. Wilson v 核对前五项，Carlos Rivera 补充两项。Carlo Corti 报告了依赖最大素数间隔数据的有限范围搜索结果。",
+      "motivation": "五的立方和二的七次方之间恰有一个素数。沿完全幂表一直往后走，还能不断遇到这种情形吗？",
+      "statement": "若正整数可写为 $a^k$，其中 $a,k$ 为整数且 $a\\ge1$、$k\\ge2$，则称它为完全幂。将不同的完全幂从小到大排列。考虑其中相邻的两项 $x<y$，要求开区间 $(x,y)$ 中恰有一个素数。\n\n这样的左端点 $x$ 有无穷多个吗？换言之，对每个非负整数 $B$，是否都能找到满足上述条件且 $x>B$ 的一对相邻完全幂？",
+      "title": "恰好容纳一个素数的相邻完全幂区间有无穷多个吗？"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-080433-719E-WisemanUniquePrimeBetweenPerfectPowers",
+  "review_scope": {
+    "boundary_cases": "One is a power here. The first open interval from one to four contains both two and three, so including one changes no qualifying pair. Neither endpoint can be prime. Multiple power representations describe a single value.",
+    "correspondence": {
+      "conclusion": "The set of lower endpoints of qualifying gaps is unbounded.",
+      "correspondence": "Both endpoints are powers and the condition on every interior integer forces them to be consecutive. Unique existence counts exactly one prime in the open interval. These interior primes are precisely those giving the lower endpoint as greatest preceding power. An infinite set of lower endpoints is equivalent to having one above every natural bound.",
+      "definitions": "Natural numbers for both endpoints, base, exponent, candidate primes and the bound. The base can be one. The exponent is at least two.",
+      "hypotheses": "Call a positive integer a perfect power if it is $a^k$ for some integers $a\\ge1$ and $k\\ge2$. Order the distinct values increasingly. Consider consecutive values $x<y$ for which the open interval $(x,y)$ contains exactly one prime.",
+      "reviewer": "site-review-uckA5TJ4zKdacZuXX5GDF3tudr4k1RzTRekDWMNE6Xg",
+      "scope": "One is a power here. The first open interval from one to four contains both two and three, so including one changes no qualifying pair. Neither endpoint can be prime. Multiple power representations describe a single value.",
+      "source_statement": "Call a positive integer a perfect power if it is $a^k$ for some integers $a\\ge1$ and $k\\ge2$. Order the distinct values increasingly. Consider consecutive values $x<y$ for which the open interval $(x,y)$ contains exactly one prime.\n\nAre there infinitely many such lower endpoints $x$? Equivalently, for every nonnegative integer $B$, is there such a pair with $x>B$?"
+    },
+    "dependencies": "Natural powers, primality, strict inequalities and unique existence.",
+    "domains": "Natural numbers for both endpoints, base, exponent, candidate primes and the bound. The base can be one. The exponent is at least two.",
+    "nonvacuity": "The gap from one hundred twenty five to one hundred twenty eight contains just the prime one hundred twenty seven.",
+    "preparer": "site-publication-84c36212fe90433979f87c2fb5922152d4ca02df",
+    "reviewer": "site-review-uckA5TJ4zKdacZuXX5GDF3tudr4k1RzTRekDWMNE6Xg",
+    "source_sha256": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b",
+    "target_digest": "ecb92c8ff7681af1142d6d4c9b4ccaed92be5d51c91542148e9fecf47ad1238b"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Gus Wiseman"
+    ],
+    "locator": "Gus Wiseman, OEIS A378355, revision eleven, lines three through five, definition, equivalent interval description and infinitude question.",
+    "path": "README.md",
+    "prior_credit": "Gus Wiseman asked the infinitude question in OEIS A378355 in 2024. Alain Marot recorded the corresponding primes in A178700 in 2010. Robert G. Wilson v checked the first five and Carlos Rivera added two. Carlo Corti reported a finite search conditional on maximal prime gap data.",
+    "revision": "84c36212fe90433979f87c2fb5922152d4ca02df",
+    "sha256": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b"
+  },
+  "source_digest": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b",
+  "sources": {
+    "README.md": {
+      "sha256": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Nat.Prime.Defs\n\ndef wisemanPower (x : ℕ) : Prop :=\n  ∃ a k : ℕ, 0 < a ∧ 2 ≤ k ∧ x = a ^ k\n\ndef wishpool_target_prop : Prop :=\n  ∀ B : ℕ, ∃ x y : ℕ, B < x ∧ x < y ∧ wisemanPower x ∧ wisemanPower y ∧\n    (∀ z : ℕ, x < z → z < y → ¬ wisemanPower z) ∧\n    (∃! p : ℕ, x < p ∧ p < y ∧ Nat.Prime p)\n",
+    "state": "preparing",
+    "target_digest": "ecb92c8ff7681af1142d6d4c9b4ccaed92be5d51c91542148e9fecf47ad1238b"
+  },
+  "target_id": "proposition"
+}
