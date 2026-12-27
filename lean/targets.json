@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "ecb92c8ff7681af1142d6d4c9b4ccaed92be5d51c91542148e9fecf47ad1238b",
-      "source": {
-        "revision": "84c36212fe90433979f87c2fb5922152d4ca02df",
-        "path": "README.md",
-        "sha256": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b",
-        "authors": [
-          "Gus Wiseman"
-        ],
-        "locator": "Gus Wiseman, OEIS A378355, revision eleven, lines three through five, definition, equivalent interval description and infinitude question.",
-        "prior_credit": "Gus Wiseman asked the infinitude question in OEIS A378355 in 2024. Alain Marot recorded the corresponding primes in A178700 in 2010. Robert G. Wilson v checked the first five and Carlos Rivera added two. Carlo Corti reported a finite search conditional on maximal prime gap data."
-      },
       "reading": {
         "en": {
           "statement": "Call a positive integer a perfect power if it is $a^k$ for some integers $a\\ge1$ and $k\\ge2$. Order the distinct values increasingly. Consider consecutive values $x<y$ for which the open interval $(x,y)$ contains exactly one prime.\n\nAre there infinitely many such lower endpoints $x$? Equivalently, for every nonnegative integer $B$, is there such a pair with $x>B$?",
@@ -35,7 +23,43 @@
           "title": "恰好容纳一个素数的相邻完全幂区间有无穷多个吗？",
           "value": "把所有指数的完全幂排在一起，判断能否在任意大的位置找到只夹着一个素数的相邻两项。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "One is a power here. The first open interval from one to four contains both two and three, so including one changes no qualifying pair. Neither endpoint can be prime. Multiple power representations describe a single value.",
+        "correspondence": {
+          "conclusion": "The set of lower endpoints of qualifying gaps is unbounded.",
+          "correspondence": "Both endpoints are powers and the condition on every interior integer forces them to be consecutive. Unique existence counts exactly one prime in the open interval. These interior primes are precisely those giving the lower endpoint as greatest preceding power. An infinite set of lower endpoints is equivalent to having one above every natural bound.",
+          "definitions": "Natural numbers for both endpoints, base, exponent, candidate primes and the bound. The base can be one. The exponent is at least two.",
+          "hypotheses": "Call a positive integer a perfect power if it is $a^k$ for some integers $a\\ge1$ and $k\\ge2$. Order the distinct values increasingly. Consider consecutive values $x<y$ for which the open interval $(x,y)$ contains exactly one prime.",
+          "reviewer": "site-review-uckA5TJ4zKdacZuXX5GDF3tudr4k1RzTRekDWMNE6Xg",
+          "scope": "One is a power here. The first open interval from one to four contains both two and three, so including one changes no qualifying pair. Neither endpoint can be prime. Multiple power representations describe a single value.",
+          "source_statement": "Call a positive integer a perfect power if it is $a^k$ for some integers $a\\ge1$ and $k\\ge2$. Order the distinct values increasingly. Consider consecutive values $x<y$ for which the open interval $(x,y)$ contains exactly one prime.\n\nAre there infinitely many such lower endpoints $x$? Equivalently, for every nonnegative integer $B$, is there such a pair with $x>B$?"
+        },
+        "dependencies": "Natural powers, primality, strict inequalities and unique existence.",
+        "domains": "Natural numbers for both endpoints, base, exponent, candidate primes and the bound. The base can be one. The exponent is at least two.",
+        "evidence": {
+          "audit_sha256": "71b7538f4594b2b2ff7c6cdbd203c0270c8158bfb7eb9cd138efa615fd43fffe",
+          "owner_pull_request": 1,
+          "proposal_sha256": "8e52d49d3a9e364a4bad0709ef8193881b637b91cc95ba1b0038bd167c780af8"
+        },
+        "nonvacuity": "The gap from one hundred twenty five to one hundred twenty eight contains just the prime one hundred twenty seven.",
+        "preparer": "site-publication-84c36212fe90433979f87c2fb5922152d4ca02df",
+        "reviewer": "site-review-uckA5TJ4zKdacZuXX5GDF3tudr4k1RzTRekDWMNE6Xg",
+        "source_sha256": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b",
+        "target_digest": "ecb92c8ff7681af1142d6d4c9b4ccaed92be5d51c91542148e9fecf47ad1238b"
+      },
+      "source": {
+        "authors": [
+          "Gus Wiseman"
+        ],
+        "locator": "Gus Wiseman, OEIS A378355, revision eleven, lines three through five, definition, equivalent interval description and infinitude question.",
+        "path": "README.md",
+        "prior_credit": "Gus Wiseman asked the infinitude question in OEIS A378355 in 2024. Alain Marot recorded the corresponding primes in A178700 in 2010. Robert G. Wilson v checked the first five and Carlos Rivera added two. Carlo Corti reported a finite search conditional on maximal prime gap data.",
+        "revision": "84c36212fe90433979f87c2fb5922152d4ca02df",
+        "sha256": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b"
+      },
+      "state": "ready",
+      "target_digest": "ecb92c8ff7681af1142d6d4c9b4ccaed92be5d51c91542148e9fecf47ad1238b"
     }
   }
 }
