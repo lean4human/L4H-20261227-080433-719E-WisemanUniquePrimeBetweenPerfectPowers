@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-080433-719E-WisemanUniquePrimeBetweenPerfectPowers",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "ecb92c8ff7681af1142d6d4c9b4ccaed92be5d51c91542148e9fecf47ad1238b",
+      "source": {
+        "revision": "84c36212fe90433979f87c2fb5922152d4ca02df",
+        "path": "README.md",
+        "sha256": "6615cff94dd8c813eb60e75ebf95feca448ef3b7c029d7bdc618e8c2c049cf6b",
+        "authors": [
+          "Gus Wiseman"
+        ],
+        "locator": "Gus Wiseman, OEIS A378355, revision eleven, lines three through five, definition, equivalent interval description and infinitude question.",
+        "prior_credit": "Gus Wiseman asked the infinitude question in OEIS A378355 in 2024. Alain Marot recorded the corresponding primes in A178700 in 2010. Robert G. Wilson v checked the first five and Carlos Rivera added two. Carlo Corti reported a finite search conditional on maximal prime gap data."
+      },
+      "reading": {
+        "en": {
+          "statement": "Call a positive integer a perfect power if it is $a^k$ for some integers $a\\ge1$ and $k\\ge2$. Order the distinct values increasingly. Consider consecutive values $x<y$ for which the open interval $(x,y)$ contains exactly one prime.\n\nAre there infinitely many such lower endpoints $x$? Equivalently, for every nonnegative integer $B$, is there such a pair with $x>B$?",
+          "title": "Do infinitely many gaps between consecutive perfect powers contain exactly one prime?",
+          "value": "Determine whether arbitrarily large consecutive perfect powers can enclose a single prime when powers of all exponents are ordered together."
+        },
+        "zh": {
+          "statement": "若正整数可写为 $a^k$，其中 $a,k$ 为整数且 $a\\ge1$、$k\\ge2$，则称它为完全幂。将不同的完全幂从小到大排列。考虑其中相邻的两项 $x<y$，要求开区间 $(x,y)$ 中恰有一个素数。\n\n这样的左端点 $x$ 有无穷多个吗？换言之，对每个非负整数 $B$，是否都能找到满足上述条件且 $x>B$ 的一对相邻完全幂？",
+          "title": "恰好容纳一个素数的相邻完全幂区间有无穷多个吗？",
+          "value": "把所有指数的完全幂排在一起，判断能否在任意大的位置找到只夹着一个素数的相邻两项。"
+        }
+      }
+    }
+  }
 }
